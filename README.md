@@ -12,11 +12,14 @@ It assumes that tests are run in GitHub Actions.
 
 ## Installation
 
-Available on Clojars.
+For Leiningen, add the Clojars dependency to `:dependencies` in `project.clj`.
 
 ```clj
 [jp.studist/annotation-reporter "0.2.0"]
 ```
+
+For the Clojure CLI, merge this entry into the `:deps` map in `deps.edn`.
+
 ```clj
 {jp.studist/annotation-reporter {:mvn/version "0.2.0"}}
 ```
